@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Trailside Outfitters is your local outdoor gear shop in Toronto, offering reliable hiking and camping gear for your next adventure.">
+
+    <title>Trailside Outfitters | Gear Up for Adventure</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                Trailside Outfitters
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gear">Gear</a></li>
+                <li><a href="#trail-info">Trail Info</a></li>
+                <li><a href="#visit">Visit Us</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">The Outdoors Start Here</p>
+
+                <h1>Gear up for your next local adventure.</h1>
+
+                <p>
+                    Reliable gear, practical advice, and everything
+                    you need to explore the outdoors with confidence.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#gear" class="btn">
+                        Shop Featured Gear
+                    </a>
+
+                    <a href="#trail-info" class="btn btn-outline">
+                        Check Trail Weather
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+
+            <div class="container">
+
+                <p class="eyebrow">Get to Know Us</p>
+
+                <h2>Your Local Adventure Starts Here</h2>
+
+                <p>
+                    Trailside Outfitters is a local outdoor gear
+                    shop in Toronto, dedicated to helping people
+                    prepare for hikes, camping trips, and weekend
+                    adventures.
+                </p>
+
+                <p>
+                    From hiking boots and backpacks to water bottles,
+                    jackets, trail snacks, and camping essentials,
+                    we offer reliable gear for every adventure.
+                    Whether you are hitting the trail for the first
+                    time or exploring somewhere new, our friendly
+                    team is here to provide practical advice and
+                    help you get outdoors with confidence.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Gear Section -->
+        <section id="gear" class="featured-gear">
+
+            <div class="container">
+
+                <p class="eyebrow">Adventure Essentials</p>
+                <h2>Featured Gear</h2>
+
+                <p class="section-description">
+                    Dependable outdoor essentials for your next adventure.
+                </p>
+
+                <div class="gear-grid">
+
+                    <!-- Product 1 -->
+                    <article class="gear-card">
+
+                        <div class="gear-image backpack">
+                            <span aria-hidden="true">🎒</span>
+                        </div>
+
+                        <div class="gear-content">
+                            <p class="category">Backpack</p>
+                            <h3>Summit Daypack</h3>
+                            <p>
+                                A lightweight, comfortable backpack
+                                designed for day hikes and weekend outings.
+                            </p>
+                            <p class="price">$59.99</p>
+                        </div>
+
+                    </article>
+
+                    <!-- Product 2 -->
+                    <article class="gear-card">
+
+                        <div class="gear-image footwear">
+                            <span aria-hidden="true">🥾</span>
+                        </div>
+
+                        <div class="gear-content">
+                            <p class="category">Footwear</p>
+                            <h3>TrailGrip Hiking Boots</h3>
+                            <p>
+                                Durable hiking boots with reliable
+                                traction and support for uneven terrain.
+                            </p>
+                            <p class="price">$124.50</p>
+                        </div>
+
+                    </article>
+
+                    <!-- Product 3 -->
+                    <article class="gear-card">
+
+                        <div class="gear-image outerwear">
+                            <span aria-hidden="true">🧥</span>
+                        </div>
+
+                        <div class="gear-content">
+                            <p class="category">Outerwear</p>
+                            <h3>RainReady Shell Jacket</h3>
+                            <p>
+                                A lightweight protective shell for
+                                unexpected rain and changing weather.
+                            </p>
+                            <p class="price">$89.00</p>
+                        </div>
+
+                    </article>
+
+                    <!-- Product 4 -->
+                    <article class="gear-card">
+
+                        <div class="gear-image accessories">
+                            <span aria-hidden="true">💧</span>
+                        </div>
+
+                        <div class="gear-content">
+                            <p class="category">Accessories</p>
+                            <h3>CampLite Water Bottle</h3>
+                            <p>
+                                A reusable water bottle designed to
+                                keep you hydrated on the go.
+                            </p>
+                            <p class="price">$22.75</p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Trail Information Section -->
+        <section id="trail-info" class="trail-info">
+
+            <div class="container">
+
+                <p class="eyebrow">Know Before You Go</p>
+
+                <h2>Plan Your Next Adventure</h2>
+
+                <p class="section-description">
+                    Check current weather conditions at your destination
+                    before heading outdoors.
+                </p>
+
+                <div class="weather-panel">
+
+                    <h3>Check Trail Weather</h3>
+
+                    <p>
+                        Enter a city to view current temperature,
+                        weather conditions, humidity, and wind speed.
+                    </p>
+
+                    <form id="weather-form">
+
+                        <label for="city-input">Destination City</label>
+
+                        <div class="weather-input-group">
+
+                            <input
+                                type="text"
+                                id="city-input"
+                                placeholder="Example: Toronto"
+                                required
+                            >
+
+                            <button
+                                type="submit"
+                                class="btn"
+                                id="weather-btn">
+                                Check Weather
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <div id="weather-result"
+                         class="weather-result"
+                         role="status"
+                         aria-live="polite">
+
+                        Enter a city to get started.
+
+                    </div>
+
+                    <p class="weather-disclaimer">
+                        Weather information is provided by Open-Meteo.
+                        Always check official trail conditions and local
+                        weather alerts before heading outdoors.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Visit Us Section -->
+        <section id="visit" class="visit">
+
+            <div class="container">
+
+                <p class="eyebrow">Stop By and Say Hello</p>
+                <h2>Visit Us</h2>
+
+                <div class="visit-grid">
+
+                    <!-- Business Information -->
+                    <div class="visit-info">
+
+                        <h3>Trailside Outfitters</h3>
+
+                        <p>
+                            Have questions about gear or your next
+                            adventure? Our friendly team is here to help.
+                        </p>
+
+                        <h3>Our Location</h3>
+
+                        <address>
+                            88 Cedar Trail Road<br>
+                            Toronto, ON
+                        </address>
+
+                        <h3>Business Hours</h3>
+
+                        <ul class="hours">
+                            <li>Monday–Friday: 9:30 AM – 7:00 PM</li>
+                            <li>Saturday: 8:00 AM – 6:00 PM</li>
+                            <li>Sunday: 10:00 AM – 5:00 PM</li>
+                        </ul>
+
+                        <h3>Contact Information</h3>
+
+                        <p>
+                            Phone:
+                            <a href="tel:+14165550126">
+                                416-555-0126
+                            </a>
+                        </p>
+
+                        <p>
+                            Email:
+                            <a href="mailto:hello@trailsideoutfitters.ca">
+                                hello@trailsideoutfitters.ca
+                            </a>
+                        </p>
+
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact">
+
+                        <h3>Send Us a Message</h3>
+
+                        <p>
+                            Let us help you prepare for your next adventure.
+                        </p>
+
+                        <form id="contact-form">
+
+                            <label for="name">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Your name"
+                                required
+                            >
+
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Your email address"
+                                required
+                            >
+
+                            <label for="message">Message</label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="How can we help?"
+                                required
+                            ></textarea>
+
+                            <button type="submit" class="btn">
+                                Send Message
+                            </button>
+
+                            <p id="form-status"
+                               role="status"
+                               aria-live="polite"></p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Trailside Outfitters. All rights reserved.</p>
+        <p>Gear Up. Get Outside. Explore More.</p>
+    </footer>
+
+</body>
+</html>
